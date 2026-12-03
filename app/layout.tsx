@@ -12,7 +12,7 @@ export default function Root({ children }: { children: React.ReactNode }) {
         <div className="bg-burgundy text-ivory text-center text-sm py-2">Free shipping on orders above ₹1,499</div>
         <header className="sticky top-0 z-20 bg-ivory/95 backdrop-blur border-b border-champagne">
           <nav className="max-w-7xl mx-auto flex items-center justify-between px-4 py-4">
-            <Link href="/" aria-label="House of Tevora — home"><img src="/logo-sm.jpg" alt="House of Tevora" width={180} height={78} className="h-14 w-auto mix-blend-multiply" /></Link>
+            <Link href="/" aria-label="House of Tevora — home"><img src="/logo-sm.png" alt="House of Tevora" width={520} height={218} className="h-14 w-auto" /></Link>
             <div className="flex gap-6 text-sm">
               <Link href="/shop">Shop All</Link><Link href="/shop?category=kurtis">Kurtis</Link>
               <Link href="/shop?category=dresses">Dresses</Link><Link href="/shop?category=ethnic-wear">Ethnic Wear</Link>
@@ -21,7 +21,7 @@ export default function Root({ children }: { children: React.ReactNode }) {
           </nav>
         </header>
         <main>{children}</main>
-        <footer className="mt-24 bg-champagne py-10 text-center text-sm">© House of Tevora. Shipping across India.</footer>
+        <footer className="mt-24 bg-champagne py-12 text-center text-sm"><img src="/logo-sm.png" alt="House of Tevora" width={520} height={218} className="h-16 w-auto mx-auto mb-4" />© House of Tevora. Shipping across India.</footer>
       </CartProvider>
     </body></html>
   );
