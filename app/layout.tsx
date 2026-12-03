@@ -16,7 +16,7 @@ export default function Root({ children }: { children: React.ReactNode }) {
             <div className="flex gap-6 text-sm">
               <Link href="/shop">Shop All</Link><Link href="/shop?category=kurtis">Kurtis</Link>
               <Link href="/shop?category=dresses">Dresses</Link><Link href="/shop?category=ethnic-wear">Ethnic Wear</Link>
-              <Link href="/shop?sort=newest">New Arrivals</Link><Link href="/cart">Cart</Link>
+              <Link href="/shop?sort=newest">New Arrivals</Link><Link href="/wholesale">Wholesale</Link><Link href="/account">Account</Link><Link href="/cart">Cart</Link>
             </div>
           </nav>
         </header>
